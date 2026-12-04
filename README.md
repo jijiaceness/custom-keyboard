@@ -79,21 +79,22 @@ The biggest challenge was definitely getting used to the applications (KiCad and
 
 |Item|Name                        |Quantity|Notes                                             |Cost (USD)|
 |----|----------------------------|--------|--------------------------------------------------|----------|
-|1   |Raspberry Pi Pico           |2       |SC0916                                            |$7.82     |
+|1   |Raspberry Pi Pico           |2       |3pcs because it was the best option               |$4.95     |
 |2   |Left PCB from JLCPCB        |1       |                                                  |$13.8     |
 |3   |Right PCB from JLCPCB       |1       |                                                  |$13.8     |
-|4   |Cherry MX Switches          |55      |70 count, Orange key switch.                      |$16.8     |
-|5   |1N4148 Diodes               |55      |100 count                                         |$3.91     |
+|4   |Cherry MX Switches          |55      |70 count, Orange key switch.                      |$8.8      |
+|5   |1N4148 Diodes               |55      |100 count                                         |$1.93     |
 |6   |M3xD4.6xL3.0 heatset inserts|52      |100 count                                         |$5.18     |
-|7   |M3x5mm screws               |7       |50 count                                          |$2.56     |
-|8   |M3x14mm screws              |6       |50 count                                          |$3.54     |
-|9   |RJ45 Shield Network Jack    |2       |Comes in pack of 2, RJHSE-XM80                    |$3.82     |
-|10  |Micro USB to USB-A Cable    |1       |1m                                                |$2.6      |
-|11  |USB-A to USB-C adapter      |1       |                                                  |$3.45     |
-|12  |Rj45 Connector              |1       |0.5m                                              |$4.37     |
-|13  |DSA Blank Custom Keycaps    |62      |85 pcs (any keycaps bigger than 1u counts as 2 pcs|$32.94    |
+|7   |M3x5mm screws               |7       |50 count                                          |$1.77     |
+|8   |M3x14mm screws              |6       |50 count                                          |$2.46     |
+|9   |RJ45 Shield Network Jack    |2       |Comes in pack of 2, RJHSE-XM80                    |$3.15     |
+|10  |Micro USB to USB-A Cable    |1       |1m                                                |$2.76     |
+|11  |USB-A to USB-C adapter      |1       |                                                  |$1.93     |
+|12  |Rj45 Connector              |1       |0.5m                                              |$4.05     |
+|13  |DSA Blank Custom Keycaps    |62      |85 pcs (any keycaps bigger than 1u counts as 2 pcs|$33.89    |
 |14  |                            |        |                                                  |          |
-|    |TOTAL                       |        |                                                  |$114.59   |
+|    |SHIPPING                    |        |                                                  |$17.61    |
+|    |TOTAL                       |        |                                                  |$88.49     |
 
 # Credits
 
