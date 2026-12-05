@@ -92,9 +92,8 @@ The biggest challenge was definitely getting used to the applications (KiCad and
 |11  |USB-A to USB-C adapter      |1       |                                                  |$1.93     |
 |12  |Rj45 Connector              |1       |0.5m                                              |$4.05     |
 |13  |DSA Blank Custom Keycaps    |62      |85 pcs (any keycaps bigger than 1u counts as 2 pcs|$33.89    |
-|14  |                            |        |                                                  |          |
-|    |SHIPPING                    |        |                                                  |$17.61    |
-|    |TOTAL                       |        |                                                  |$88.49     |
+|14  |SHIPPING                    |        |                                                  |$17.61    |
+|    |TOTAL                       |        |                                                  |$116.08   |
 
 # Credits
 
